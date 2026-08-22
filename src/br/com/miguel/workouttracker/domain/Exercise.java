@@ -1,15 +1,18 @@
 package br.com.miguel.workouttracker.domain;
 
+import java.util.Objects;
+
 public class Exercise {
     private String name;
     private int set;
-    private Double weight;
+    private Double maxWeight;
     private int reps;
 
-    public Exercise(String name, int set, int reps) {
-        this.name = name;
+    public Exercise(String name, int set, int reps, Double maxWeight) {
+        this.name = Objects.requireNonNull(name, "Exercise name cannot be null");
         this.set = set;
         this.reps = reps;
+        this.maxWeight = Objects.requireNonNull(maxWeight, "The maximum weight cannot be null");
     }
 
     public String getName() {
@@ -36,15 +39,15 @@ public class Exercise {
         this.reps = reps;
     }
 
-    public Double getWeight() {
-        return weight;
+    public Double getMaxWeight() {
+        return maxWeight;
     }
 
-    public void setWeight(Double weight) {
-        this.weight = weight;
+    public void setMaxWeight(Double maxWeight) {
+        this.maxWeight = maxWeight;
     }
 
     public void trainingVolumeCalculation() {
-        System.out.println("Your training volume at: " + name + "is: " + set * (reps + weight) + " kg");
+        System.out.println("Your training volume at: " + name + "is: " + set * (reps + maxWeight) + " kg");
     }
 }
