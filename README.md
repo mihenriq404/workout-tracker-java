@@ -4,7 +4,7 @@ A simple workout tracking system built with Java.
 
 ## About
 
-This project was created to practice Java and Object-Oriented Programming concepts through the development of a simple workout tracking system.
+This project was created to practice Java, Object-Oriented Programming concepts and Java Collections through the development of a simple workout tracking system.
 
 ## Current Features
 
@@ -19,13 +19,9 @@ This project was created to practice Java and Object-Oriented Programming concep
 - Git
 - GitHub
 
-## Project Structure
+## Status
 
-```text
-src/
-└── main/
-    └── java/
-        └── br.com.miguel.workouttracker/
-            ├── domain/
-            ├── service/
-            └── Main.java
+🚧 In development.
+
+More features will be added as the project evolves.
+:::
