@@ -7,9 +7,13 @@ import java.util.Map;
 
 public class WorkoutTrackerService {
 
-    public void addExercise(GymMember gymMember,Exercise exercise) {
+    public void addExercise(GymMember gymMember,Exercise exercise, double maxWeight) {
         Map<String, Double> records = gymMember.getRecords();
-        records.put(exercise.getName(), exercise.getMaxWeight());
+        if (maxWeight < 0){
+            System.err.println("Warning: maxWeight cannot be negative");
+            return;
+        }
+        records.put(exercise.getName(),maxWeight);
     }
 
     public void removeExercise(GymMember gymMember,Exercise exercise) {
